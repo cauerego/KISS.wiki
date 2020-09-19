@@ -15,3 +15,7 @@ which helped me to realise there had to be a simple way https://github.com/casey
 finally, i noticed the simple way requires a very weird `path: app/build/outputs/apk/debug/app-debug.apk`
 
 nope. freaking https://help.github.com/actions/language-and-framework-guides/building-and-testing-java-with-gradle didn't help at all!
+
+anyway, this was the awesome result!
+
+https://github.com/cauerego/KISS/actions/runs/262484907
